@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #f5f5f5;
+}
+
+/*Header*/
+
+header{
+    background-color: #0D1426;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 120px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu{
+    display: flex;
+    gap: 50px;
+}
+
+.menu a{
+    color: white;
+}
+
+/*Hero*/
+
+.hero{
+    background-color: #c4a0f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 40px 200px;
+}
+
+.hero-texto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: auto;
+}
+
+.hero-texto h1{
+    font-size: 45px;
+    margin-bottom: 20px;
+    color: #0D1426;
+}
+
+.hero-texto p{
+    margin-bottom: 20px;
+    color: #0D1426;
+    align-items: center;
+    justify-content: center;
+}
+
+.botones{
+    display: flex;
+    gap: 15px;
+}
+
+.btn{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.morado{
+    background-color: #6c0df0;
+    color: white;
+}
+
+.hero img{
+    width: 200px;
+    border-radius: 15px;
+    margin-top: 10%;
+}
+
+
+/*Productos*/
+
+.productos{
+    padding: 90px 120px;
+    background: #f5f0ff;
+}
+
+.productos h2{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 30px;
+}
+
+.card{
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden; /* Esto hace que las esquinas de la imagen respeten el redondeado de la tarjeta */
+    border: 1px solid #e5e7eb; /* El borde gris sutil que se nota en la imagen */
+    display: flex;
+    flex-direction: column;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain; /* Evita que la foto del producto se deforme */
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* Diferentes colores de fondo para cada tarjeta de la imagen */
+.card:nth-child(1) img { background-color: #f3e8ff; } /* Morado claro */
+.card:nth-child(2) img { background-color: #dcfce7; } /* Verde claro */
+.card:nth-child(3) img { background-color: #e0f2fe; } /* Azul claro */
+.card:nth-child(4) img { background-color: #fef3c7; } /* Crema */
+.card:nth-child(5) img { background-color: #fef9c3; } /* Amarillo claro */
+.card:nth-child(6) img { background-color: #ffe4e6; } /* Rosa claro */
+
+.card-texto{
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.precio{
+    color: #6c0df0;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.comprar{
+    background-color: #6c0df0;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/*Footer*/
+
+footer{
+    background-color: #0D1426;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.redes{
+    display: flex;
+    gap: 30px;
+}
+
+.redes a{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+
+
